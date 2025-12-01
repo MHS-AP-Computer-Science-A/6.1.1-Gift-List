@@ -14,7 +14,7 @@ public class GiftList {
 
 
         // 5. Use an initializer list to create an array called 'friendGiftList'
-        //    The array should be set to things you'd like to give your friends
+        //    The array contain at least 6 things you'd like to give your friends
 
 
         // 6. Print the elements of friendsGiftList to show the values
@@ -25,3 +25,4 @@ public class GiftList {
 
 
 }
+
